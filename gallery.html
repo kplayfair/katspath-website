@@ -45,25 +45,53 @@
   <section class="section section--white">
     <div class="container">
 
-      <!-- Placeholder when no photos yet -->
-      <div class="gallery-placeholder fade-in" id="gallery-placeholder">
-        <svg class="gallery-placeholder__icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
-        </svg>
-        <p class="gallery-placeholder__text">Photos coming soon!</p>
-        <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 1rem;">
-          Add photos to the <code>images/engagement/</code> and <code>images/gallery/</code> folders.
-        </p>
-      </div>
-
-      <!-- Gallery Grid (hidden until photos are added) -->
-      <div class="gallery-grid" id="gallery-grid" style="display: none;">
-        <!-- Photos will be added here -->
-        <!-- Example structure:
-        <div class="gallery-item">
-          <img src="images/engagement/photo1.jpg" alt="Katherine and Jeremy">
+      <!-- Gallery Grid -->
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF0378.jpg" alt="Katherine and Jeremy" loading="lazy">
         </div>
-        -->
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF0486.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF0500.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF0527.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF0545.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF8101.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF8598.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF8641.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/engagement/DSCF8655.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/gallery/DSC02006-2.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/gallery/DSC02048.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/gallery/DSC02108.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/gallery/DSC02147.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/gallery/DSC02157.jpg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="images/gallery/Playfairfamily-DebbyHoefnagelsPhotography-39.jpeg" alt="Katherine and Jeremy" loading="lazy">
+        </div>
       </div>
 
     </div>
@@ -82,39 +110,5 @@
   </footer>
 
   <script src="js/main.js"></script>
-  <script>
-    // Simple gallery loader - checks for images and displays them
-    // To add photos: place them in images/engagement/ or images/gallery/
-    // Then uncomment and update the gallery items below
-
-    /*
-    // Example: Uncomment and customize when you have photos
-    const photos = [
-      { src: 'images/engagement/photo1.jpg', alt: 'Katherine and Jeremy engagement photo' },
-      { src: 'images/engagement/photo2.jpg', alt: 'Katherine and Jeremy engagement photo' },
-      { src: 'images/gallery/photo1.jpg', alt: 'Katherine and Jeremy' },
-      // Add more photos here
-    ];
-
-    if (photos.length > 0) {
-      const placeholder = document.getElementById('gallery-placeholder');
-      const grid = document.getElementById('gallery-grid');
-
-      placeholder.style.display = 'none';
-      grid.style.display = 'grid';
-
-      photos.forEach(photo => {
-        const item = document.createElement('div');
-        item.className = 'gallery-item fade-in';
-        item.innerHTML = `<img src="${photo.src}" alt="${photo.alt}" loading="lazy">`;
-        grid.appendChild(item);
-      });
-
-      // Reinitialize lightbox for new images
-      initGalleryLightbox();
-      initFadeInAnimations();
-    }
-    */
-  </script>
 </body>
 </html>

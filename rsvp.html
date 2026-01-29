@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSVP | Katherine & Jeremy</title>
+  <meta name="description" content="RSVP to Katherine and Jeremy's wedding.">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__logo">K & J</a>
+
+      <button class="nav__toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav__links">
+        <button class="nav__close" aria-label="Close navigation">&times;</button>
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="schedule.html" class="nav__link">Schedule</a></li>
+        <li><a href="travel.html" class="nav__link">Travel</a></li>
+        <li><a href="things-to-do.html" class="nav__link">Things to Do</a></li>
+        <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+        <li><a href="faq.html" class="nav__link">FAQ</a></li>
+        <li><a href="rsvp.html" class="nav__link nav__link--active nav__link--cta">RSVP</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1 class="page-header__title">RSVP</h1>
+    <p class="page-header__subtitle">We can't wait to celebrate with you</p>
+  </header>
+
+  <!-- RSVP Section -->
+  <section class="section section--white">
+    <div class="container">
+
+      <!-- Step 1: Guest Lookup -->
+      <div id="lookup-section" class="rsvp-form fade-in">
+        <div class="guest-lookup">
+          <h2 class="guest-lookup__title">Find Your Invitation</h2>
+          <p class="guest-lookup__description">
+            Enter your name and the household code from your invitation to RSVP.
+          </p>
+
+          <form id="guest-lookup-form">
+            <div class="form-group">
+              <label for="guest-name">Your Name</label>
+              <input type="text" id="guest-name" name="guest-name" placeholder="First and Last Name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="household-code">Household Code</label>
+              <input type="text" id="household-code" name="household-code" placeholder="e.g., SMITH2026" required style="text-transform: uppercase;">
+            </div>
+
+            <div id="lookup-error" class="form-error" style="display: none;"></div>
+
+            <button type="submit" class="btn btn--primary" style="width: 100%; margin-top: 1rem;">
+              Find My Invitation
+            </button>
+          </form>
+
+          <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-light);">
+            Can't find your code? Check your invitation or <a href="mailto:katherineandjermey@katspath.com" style="color: var(--leaf);">contact us</a>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 2: Event RSVP (hidden initially) -->
+      <div id="events-section" style="display: none;">
+        <div class="rsvp-form fade-in">
+          <div class="text-center" style="margin-bottom: 2rem;">
+            <h2 style="margin-bottom: 0.5rem;">Welcome, <span id="guest-name-display"></span>!</h2>
+            <p style="color: var(--text-light);">Please respond to each event you're invited to.</p>
+          </div>
+
+          <form id="rsvp-form">
+            <div id="events-container">
+              <!-- Event cards will be dynamically inserted here -->
+            </div>
+
+            <div id="rsvp-error" class="form-error" style="display: none; margin-top: 1rem;"></div>
+
+            <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+              <button type="button" class="btn btn--secondary" onclick="goBackToLookup()">
+                Back
+              </button>
+              <button type="submit" class="btn btn--primary" style="flex: 1;">
+                Submit RSVP
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Step 3: Confirmation (hidden initially) -->
+      <div id="confirmation-section" style="display: none;">
+        <div class="rsvp-form fade-in">
+          <div class="form-success" style="background: none; border: none; padding: 0;">
+            <svg style="width: 64px; height: 64px; color: var(--leaf); margin-bottom: 1.5rem;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+            <h2 style="color: var(--leaf); margin-bottom: 1rem;">Thank You!</h2>
+            <p style="color: var(--text-dark); margin-bottom: 2rem;">
+              Your RSVP has been received. We're so excited to celebrate with you!
+            </p>
+
+            <div id="confirmation-summary" style="text-align: left; margin-bottom: 2rem;">
+              <!-- Summary will be inserted here -->
+            </div>
+
+            <p style="font-style: italic; color: var(--text-light); font-size: 0.9rem;">
+              A confirmation email will be sent to you shortly.
+              If you need to make changes, please contact us.
+            </p>
+
+            <a href="index.html" class="btn btn--secondary" style="margin-top: 2rem;">
+              Return Home
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Deadline Reminder -->
+  <section class="section section--ivory">
+    <div class="container text-center">
+      <p class="fade-in" style="font-style: italic; color: var(--text-light);">
+        Please RSVP by the date indicated on your invitation.<br>
+        We need final headcounts to ensure everyone has a wonderful time.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer__names">Katherine & Jeremy</p>
+    <p class="footer__date">November 7, 2026 &middot; Austin, Texas</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/rsvp.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Katherine & Jeremy Wedding Website
 
-Wedding website for November 7, 2026 at Barr Mansion, Austin, TX.
+Wedding website for October 16, 2027 at Barr Mansion, Austin, TX.
 
 ## Quick Start
 

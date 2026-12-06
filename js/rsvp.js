@@ -102,10 +102,10 @@ function showEventsForm() {
 
   // Build event forms
   const events = [
-    { key: 'rehearsalDinner', name: 'Rehearsal Dinner', date: 'Friday, November 6, 2026', hasMeal: true },
-    { key: 'welcomeDrinks', name: 'Welcome Drinks', date: 'Friday, November 6, 2026', hasMeal: false },
-    { key: 'ceremonyReception', name: 'Ceremony & Reception', date: 'Saturday, November 7, 2026', hasMeal: true },
-    { key: 'dayAfterBrunch', name: 'Day-After Brunch', date: 'Sunday, November 8, 2026', hasMeal: false }
+    { key: 'rehearsalDinner', name: 'Rehearsal Dinner', date: 'Friday, October 15, 2027', hasMeal: true },
+    { key: 'welcomeDrinks', name: 'Welcome Drinks', date: 'Friday, October 15, 2027', hasMeal: false },
+    { key: 'ceremonyReception', name: 'Ceremony & Reception', date: 'Saturday, October 16, 2027', hasMeal: true },
+    { key: 'dayAfterBrunch', name: 'Day-After Brunch', date: 'Sunday, October 17, 2027', hasMeal: false }
   ];
 
   let eventsHTML = '';

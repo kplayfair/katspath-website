@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Katherine & Jeremy | November 7, 2026</title>
-  <meta name="description" content="Katherine and Jeremy are getting married on November 7, 2026 in Austin, Texas. Join us to celebrate!">
+  <title>Katherine & Jeremy | October 16, 2027</title>
+  <meta name="description" content="Katherine and Jeremy are getting married on October 16, 2027 in Austin, Texas. Join us to celebrate!">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Katherine & Jeremy | November 7, 2026">
+  <meta property="og:title" content="Katherine & Jeremy | October 16, 2027">
   <meta property="og:description" content="We're getting married! Join us in Austin, Texas.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://katspath.com">
@@ -18,12 +18,12 @@
   <!-- Styles -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="home">
 
   <!-- Navigation -->
   <nav class="nav">
     <div class="nav__container">
-      <a href="index.html" class="nav__logo">K & J</a>
+      <a href="index.html" class="nav__logo">Katherine <span class="nav__amp">&amp;</span> Jeremy</a>
 
       <button class="nav__toggle" aria-label="Toggle navigation">
         <span></span>
@@ -39,36 +39,61 @@
         <li><a href="things-to-do.html" class="nav__link">Things to Do</a></li>
         <li><a href="gallery.html" class="nav__link">Gallery</a></li>
         <li><a href="faq.html" class="nav__link">FAQ</a></li>
-        <li><a href="rsvp.html" class="nav__link nav__link--cta">RSVP</a></li>
+        <li><a href="rsvp.html" class="nav__link">RSVP</a></li>
       </ul>
     </div>
   </nav>
 
   <!-- Hero Section -->
   <section class="hero">
-    <p class="hero__names">Katherine & Jeremy</p>
-    <h1 class="hero__title">Save the Date</h1>
-    <p class="hero__date">November 7, 2026</p>
-    <p class="hero__location">Austin, Texas</p>
-
-    <div class="hero__scroll">
-      <span>Scroll</span>
-      <div class="hero__scroll-line"></div>
+    <div class="hero__card">
+      <img class="hero__photo"
+           src="images/hero/hero-1600.jpg"
+           srcset="images/hero/hero-900.jpg 900w, images/hero/hero-1600.jpg 1600w, images/hero/hero-2600.jpg 2600w"
+           sizes="100vw"
+           width="1600" height="1581"
+           alt="Katherine and Jeremy, dressed up and laughing on the way to a party">
     </div>
   </section>
 
-  <!-- Welcome Section -->
+  <!-- Welcome Section: the back of a postcard -->
   <section class="section section--white">
-    <div class="container text-center">
-      <div class="divider fade-in"></div>
-      <h2 class="fade-in">We're Getting Married</h2>
-      <p class="fade-in" style="max-width: 600px; margin: 0 auto 2rem; font-size: 1.1rem;">
-        With joy in our hearts, we invite you to celebrate our wedding at Barr Mansion in Austin, Texas.
-        We can't wait to share this special day with our loved ones.
-      </p>
-      <div class="fade-in" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-        <a href="rsvp.html" class="btn btn--primary">RSVP Now</a>
-        <a href="schedule.html" class="btn btn--secondary">View Schedule</a>
+    <div class="container">
+      <div class="postcard fade-in">
+        <div class="postcard__body">
+          <div class="postcard__message">
+            <h2>We're Getting Married</h2>
+            <p>
+              With joy in our hearts, we invite you to celebrate our wedding at Barr Mansion in Austin, Texas.
+              We can't wait to share this special day with our loved ones.
+            </p>
+            <div class="postcard__actions">
+              <a href="schedule.html" class="btn btn--primary">View Schedule</a>
+            </div>
+          </div>
+          <div class="postcard__address">
+            <svg class="postcard__postmark" viewBox="0 0 260 130" fill="none" stroke="currentColor" aria-hidden="true">
+              <circle cx="62" cy="65" r="56" stroke-width="2.2"/>
+              <circle cx="62" cy="65" r="38" stroke-width="1.4"/>
+              <path id="pm-top" d="M 15 65 A 47 47 0 0 1 109 65" stroke="none"/>
+              <path id="pm-bot" d="M 12 65 A 50 50 0 0 0 112 65" stroke="none"/>
+              <text font-family="'Encode Sans Expanded', sans-serif" font-weight="700" font-size="10.5" letter-spacing="1.6" fill="currentColor" stroke="none" text-anchor="middle"><textPath href="#pm-top" startOffset="50%">AUSTIN</textPath></text>
+              <text font-family="'Encode Sans Expanded', sans-serif" font-weight="700" font-size="10.5" letter-spacing="1.6" fill="currentColor" stroke="none" text-anchor="middle"><textPath href="#pm-bot" startOffset="50%">TEXAS</textPath></text>
+              <text x="62" y="61" font-family="'Encode Sans Expanded', sans-serif" font-weight="700" font-size="11" letter-spacing="0.6" fill="currentColor" stroke="none" text-anchor="middle">OCT 16</text>
+              <text x="62" y="77" font-family="'Encode Sans Expanded', sans-serif" font-weight="700" font-size="11" letter-spacing="0.6" fill="currentColor" stroke="none" text-anchor="middle">2027</text>
+              <path d="M124 35 q11 -9 22 0 t22 0 t22 0 t22 0 t22 0 t22 0 M124 50 q11 -9 22 0 t22 0 t22 0 t22 0 t22 0 t22 0 M124 65 q11 -9 22 0 t22 0 t22 0 t22 0 t22 0 t22 0 M124 80 q11 -9 22 0 t22 0 t22 0 t22 0 t22 0 t22 0 M124 95 q11 -9 22 0 t22 0 t22 0 t22 0 t22 0 t22 0" stroke-width="1.8"/>
+            </svg>
+            <div class="postcard__stamp-wrap" aria-hidden="true">
+              <div class="postcard__stamp">
+                <span class="postcard__stamp-photo"></span>
+                <span class="postcard__stamp-text">Austin &middot; Texas</span>
+              </div>
+            </div>
+            <p class="postcard__line">Saturday, October 16, 2027</p>
+            <p class="postcard__line">Barr Mansion</p>
+            <p class="postcard__line">Austin, Texas</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -82,7 +107,7 @@
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
           </svg>
           <h3 class="info-card__title">The Date</h3>
-          <p class="info-card__text">Saturday, November 7, 2026</p>
+          <p class="info-card__text">Saturday, October 16, 2027</p>
         </div>
 
         <div class="info-card fade-in">
@@ -110,7 +135,7 @@
   <!-- Footer -->
   <footer class="footer">
     <p class="footer__names">Katherine & Jeremy</p>
-    <p class="footer__date">November 7, 2026 &middot; Austin, Texas</p>
+    <p class="footer__date">October 16, 2027 &middot; Austin, Texas</p>
   </footer>
 
   <script src="js/main.js"></script>

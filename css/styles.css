@@ -1086,10 +1086,16 @@ body {
 }
 
 /* grain: dark flecks on the paper, paper-coloured flecks knocked out of the ink */
+/* the grain is printed on the page: it spans the whole document and scrolls with the content */
+body {
+  position: relative;
+  min-height: 100vh;
+}
+
 body::before,
 body::after {
   content: '';
-  position: fixed;
+  position: absolute;
   inset: 0;
   z-index: 3000;
   pointer-events: none;
